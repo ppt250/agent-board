@@ -1,0 +1,14 @@
+__pycache__/
+*.log
+current_url.txt
+live-snapshot.json
+
+# --- Public repo sanitization rules ---
+data-snapshot.json
+tasks.json
+auth.conf
+.env
+.env.*
+
+# --- Final public hygiene rules ---
+HANDOVER-*.md

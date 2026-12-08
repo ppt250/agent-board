@@ -1,0 +1,13 @@
+{
+  "now": "12:00",
+  "usage": {
+    "codex": {"today_tok": 120000, "today_cost": 0.15, "week_tok": 850000, "week_cost": 1.05},
+    "antigravity": {"today_tok": 150000, "today_cost": 0.20, "week_tok": 920000, "week_cost": 1.25}
+  },
+  "series30": [{"label": "01-01", "v": 120000}],
+  "procs": {"agy": 1, "codex": 0},
+  "repos": [{"name": "demo-repo", "head": "abc1234 feat: initial release", "dirty": 0, "commits": []}],
+  "tasks": [{"wb_id": "T-001", "project": "Demo", "title": "Sample task", "agent": "codex", "status": "已完成", "progress": 100}],
+  "quota_notes": [],
+  "updated": "2026-01-01 12:00"
+}
